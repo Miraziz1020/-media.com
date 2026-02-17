@@ -1,0 +1,75 @@
+body {
+    background: black;
+}
+
+.box {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box1 {
+    background-color: red;
+    width: 200px;
+    height: 200px;
+    color: white;
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+
+h6 {
+    text-align: center;
+}
+
+@media (min-width: 977px) and (max-width: 1237px) {
+    .box {
+        flex-wrap: wrap;
+    }
+
+    body {
+        background: yellow;
+    }
+
+    .box1 {
+        width: 320px;
+        height: 320px;
+        background: blue;
+        
+    }
+
+}
+
+@media (min-width: 660px) and (max-width: 976px) {
+    .box {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    body {
+        background: purple;
+    }
+
+    .box1 {
+        width: 320px;
+        height: 320px;
+        background: wheat;
+    }
+
+}
+
+@media (min-width: 0px) and (max-width: 659px) {
+    .box {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    body {
+        background: purple;
+    }
+
+    .box1 {
+        width: 320px;
+        height: 320px;
+        background: wheat;
+    }
+
+}
